@@ -1,0 +1,120 @@
+2025/12/24 12:24:21 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:24:23 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:24:23 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:24:25 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:24:26 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:24:29 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:24:32 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:24:39 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:24:53 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:25:19 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:26:11 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:27:11 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:28:12 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:29:13 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:30:14 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:31:14 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:32:15 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:33:16 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:34:17 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:35:17 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:36:18 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:37:19 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:38:19 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:39:20 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:40:20 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:41:21 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:42:22 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:43:22 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:43:32 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:43:33 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:43:34 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:43:36 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:43:37 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:43:39 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:43:43 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:43:50 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:44:03 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:44:30 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:45:21 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:46:22 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:47:23 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:48:24 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:49:25 [emerg] 1#1: host not found in upstream "flutter_web_app" in /etc/nginx/conf.d/flutterapp.conf:6
+2025/12/24 12:50:25 [notice] 1#1: using the "epoll" event method
+2025/12/24 12:50:25 [notice] 1#1: nginx/1.29.4
+2025/12/24 12:50:25 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2025/12/24 12:50:25 [notice] 1#1: OS: Linux 6.4.16-linuxkit
+2025/12/24 12:50:25 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2025/12/24 12:50:25 [notice] 1#1: start worker processes
+2025/12/24 12:50:25 [notice] 1#1: start worker process 20
+2025/12/24 12:50:25 [notice] 1#1: start worker process 21
+2025/12/24 12:50:25 [notice] 1#1: start worker process 22
+2025/12/24 12:50:25 [notice] 1#1: start worker process 23
+2025/12/24 12:51:15 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/12/24 12:51:15 [notice] 20#20: gracefully shutting down
+2025/12/24 12:51:15 [notice] 20#20: exiting
+2025/12/24 12:51:15 [notice] 21#21: gracefully shutting down
+2025/12/24 12:51:15 [notice] 21#21: exiting
+2025/12/24 12:51:15 [notice] 22#22: gracefully shutting down
+2025/12/24 12:51:15 [notice] 22#22: exiting
+2025/12/24 12:51:15 [notice] 23#23: gracefully shutting down
+2025/12/24 12:51:15 [notice] 23#23: exiting
+2025/12/24 12:51:15 [notice] 20#20: exit
+2025/12/24 12:51:15 [notice] 21#21: exit
+2025/12/24 12:51:15 [notice] 22#22: exit
+2025/12/24 12:51:15 [notice] 23#23: exit
+2025/12/24 12:51:15 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2025/12/24 12:51:15 [notice] 1#1: worker process 20 exited with code 0
+2025/12/24 12:51:15 [notice] 1#1: worker process 21 exited with code 0
+2025/12/24 12:51:15 [notice] 1#1: signal 29 (SIGIO) received
+2025/12/24 12:51:15 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/12/24 12:51:15 [notice] 1#1: worker process 22 exited with code 0
+2025/12/24 12:51:15 [notice] 1#1: signal 29 (SIGIO) received
+2025/12/24 12:51:15 [notice] 1#1: signal 17 (SIGCHLD) received from 23
+2025/12/24 12:51:15 [notice] 1#1: worker process 23 exited with code 0
+2025/12/24 12:51:15 [notice] 1#1: exit
+2025/12/24 12:51:16 [notice] 1#1: using the "epoll" event method
+2025/12/24 12:51:16 [notice] 1#1: nginx/1.29.4
+2025/12/24 12:51:16 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2025/12/24 12:51:16 [notice] 1#1: OS: Linux 6.4.16-linuxkit
+2025/12/24 12:51:16 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2025/12/24 12:51:16 [notice] 1#1: start worker processes
+2025/12/24 12:51:16 [notice] 1#1: start worker process 21
+2025/12/24 12:51:16 [notice] 1#1: start worker process 22
+2025/12/24 12:51:16 [notice] 1#1: start worker process 23
+2025/12/24 12:51:16 [notice] 1#1: start worker process 24
+2025/12/24 13:00:25 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/12/24 13:00:25 [notice] 23#23: gracefully shutting down
+2025/12/24 13:00:25 [notice] 21#21: gracefully shutting down
+2025/12/24 13:00:25 [notice] 21#21: exiting
+2025/12/24 13:00:25 [notice] 22#22: gracefully shutting down
+2025/12/24 13:00:25 [notice] 22#22: exiting
+2025/12/24 13:00:25 [notice] 24#24: gracefully shutting down
+2025/12/24 13:00:25 [notice] 24#24: exiting
+2025/12/24 13:00:25 [notice] 23#23: exiting
+2025/12/24 13:00:25 [notice] 23#23: exit
+2025/12/24 13:00:25 [notice] 21#21: exit
+2025/12/24 13:00:25 [notice] 22#22: exit
+2025/12/24 13:00:25 [notice] 24#24: exit
+2025/12/24 13:00:25 [notice] 1#1: signal 17 (SIGCHLD) received from 23
+2025/12/24 13:00:25 [notice] 1#1: worker process 23 exited with code 0
+2025/12/24 13:00:25 [notice] 1#1: signal 29 (SIGIO) received
+2025/12/24 13:00:25 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/12/24 13:00:25 [notice] 1#1: worker process 21 exited with code 0
+2025/12/24 13:00:25 [notice] 1#1: worker process 22 exited with code 0
+2025/12/24 13:00:25 [notice] 1#1: signal 29 (SIGIO) received
+2025/12/24 13:00:25 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2025/12/24 13:00:25 [notice] 1#1: signal 17 (SIGCHLD) received from 24
+2025/12/24 13:00:25 [notice] 1#1: worker process 24 exited with code 0
+2025/12/24 13:00:25 [notice] 1#1: exit
+2025/12/24 13:00:26 [notice] 1#1: using the "epoll" event method
+2025/12/24 13:00:26 [notice] 1#1: nginx/1.29.4
+2025/12/24 13:00:26 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2025/12/24 13:00:26 [notice] 1#1: OS: Linux 6.4.16-linuxkit
+2025/12/24 13:00:26 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2025/12/24 13:00:26 [notice] 1#1: start worker processes
+2025/12/24 13:00:26 [notice] 1#1: start worker process 20
+2025/12/24 13:00:26 [notice] 1#1: start worker process 21
+2025/12/24 13:00:26 [notice] 1#1: start worker process 22
+2025/12/24 13:00:26 [notice] 1#1: start worker process 23
